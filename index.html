@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotsound8</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="menu-btn" id="open-sidebar">☰</button>
+      <div class="logo-wrap">
+        <h1 class="logo">Spotsound8</h1>
+        <p class="logo-subtitle">Learn English through music</p>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <button class="icon-btn">⌕</button>
+    </div>
+  </header>
+  <div id="sidebar-overlay" class="sidebar-overlay hidden"></div>
+
+<aside id="sidebar" class="sidebar hidden">
+  <div class="sidebar-header">
+    <h3>Navigation</h3>
+    <button id="close-sidebar" class="close-sidebar-btn">✕</button>
+  </div>
+
+  <nav class="sidebar-nav">
+    <button class="sidebar-link" data-target="home-section">Home</button>
+    <button class="sidebar-link" data-target="modules-section">Modules</button>
+    <button class="sidebar-link" data-page="module4-page" data-target="module4-section">Module 4</button>
+    <button class="sidebar-link" data-page="song-page" data-target="song-section">Song page</button>
+    <button class="sidebar-link" data-page="song-page" data-target="task1">Task 1</button>
+    <button class="sidebar-link" data-page="song-page" data-target="task2">Task 2</button>
+    <button class="sidebar-link" data-page="song-page" data-target="task3">Task 3</button>
+    <button class="sidebar-link" data-page="song-page" data-target="task4">Task 4</button>
+    <button class="sidebar-link" data-page="song-page" data-target="task5">Task 5</button>
+    <button class="sidebar-link" data-page="song-page" data-target="task6">Task 6</button>
+  </nav>
+</aside>
+
+  <!-- ГЛАВНАЯ СТРАНИЦА -->
+  <div id="home-page">
+    <section class="hero" id="home-section">
+    </section>
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-tag">Supplementary tool for Spotlight 8</p>
+          <h2>Learn English through songs, lyrics and interactive tasks</h2>
+          <p class="hero-description">
+            “Spotsound8” is an interactive online resource designed to help students improve
+            vocabulary and listening skills with engaging songs and auto-checked activities.
+          </p>
+        </div>
+        <div class="hero-image">
+          <div class="mock-cover">
+            <span>SPOTLIGHT 8</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="container">
+
+      <section class="info-grid">
+        <div class="card info-card">
+          <h3>Overview</h3>
+          <p>
+            “Spotsound8” is an interactive online resource designed as a supplementary tool
+            for the Spotlight 8 English language course. The website combines engaging songs
+            with ready-made, auto-graded exercises to reinforce vocabulary and listening skills.
+          </p>
+        </div>
+
+        <div class="card info-card">
+          <h3>Key Features</h3>
+          <ul>
+            <li>Module-based structure</li>
+            <li>Song library</li>
+            <li>Auto-graded exercises</li>
+            <li>Mobile-friendly design</li>
+          </ul>
+        </div>
+
+        <div class="card info-card">
+          <h3>How to Use</h3>
+          <ol>
+            <li>Select a module from the Spotlight 8 syllabus</li>
+            <li>Choose a song from the curated list</li>
+            <li>Complete the tasks in order</li>
+            <li>Check your score and review mistakes</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="modules-section" id="modules-section">
+      </section>
+        <div class="section-head">
+          <h2>Modules</h2>
+          <p>Choose a module to start learning through music</p>
+        </div>
+
+        <div class="modules-grid">
+          <div class="module-card module-cyan">
+            <div class="module-number">01</div>
+            <h3>Socialising</h3>
+            <p>Friendship, communication, introductions</p>
+          </div>
+
+          <div class="module-card module-red">
+            <div class="module-number">02</div>
+            <h3>Food & Shopping</h3>
+            <p>Food, shops, buying, daily situations</p>
+          </div>
+
+          <div class="module-card module-white">
+            <div class="module-number">03</div>
+            <h3>Great Minds</h3>
+            <p>Ideas, achievements, inspiration</p>
+          </div>
+
+          <div class="module-card module-cyan" id="open-module-4">
+            <div class="module-number">04</div>
+            <h3>Be yourself</h3>
+            <p>Identity, confidence, appearance</p>
+          </div>
+
+          <div class="module-card module-red">
+            <div class="module-number">05</div>
+            <h3>Global Issues</h3>
+            <p>Society, environment, world problems</p>
+          </div>
+
+          <div class="module-card module-white">
+            <div class="module-number">06</div>
+            <h3>Culture Exchanges</h3>
+            <p>Traditions, communication, countries</p>
+          </div>
+
+          <div class="module-card module-cyan">
+            <div class="module-number">07</div>
+            <h3>Education</h3>
+            <p>School life, learning, future goals</p>
+          </div>
+
+          <div class="module-card module-red">
+            <div class="module-number">08</div>
+            <h3>Pastimes</h3>
+            <p>Hobbies, leisure, favourite activities</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- СТРАНИЦА MODULE 4 -->
+  <div id="module4-page" class="hidden">
+    <main class="container">
+      <div class="back-row">
+        <button class="back-btn" id="back-home">← Back to Home</button>
+      </div>
+
+      <section class="module-hero" id="module4-section">
+        <div class="module-hero-content">
+          <div>
+            <p class="module-label">Module 4</p>
+            <h2>Be yourself</h2>
+            <p class="module-hero-text">
+              This module focuses on identity, confidence, inner beauty and self-esteem.
+              Here students can explore songs and tasks connected with personal qualities,
+              insecurities and self-expression.
+            </p>
+          </div>
+          <div class="module-badge">04</div>
+        </div>
+      </section>
+
+      <section class="songs-section">
+        <div class="section-head">
+          <h2>Songs in this module</h2>
+          <p>Choose a song to open the learning page</p>
+        </div>
+
+        <div class="songs-list">
+          <div class="song-card" id="open-song-page">
+  <div class="song-image album-cover-small">
+  <img src="images/one-direction-cover.png" alt="What Makes You Beautiful cover">
+</div>
+  <div class="song-info">
+    <h3>What Makes You Beautiful</h3>
+    <p class="song-artist">One Direction</p>
+    <p class="song-keywords">Inner beauty, self-confidence, insecurities</p>
+  </div>
+</div>
+
+          <div class="song-card">
+            <div class="song-image">SUGGESTED SONG</div>
+            <div class="song-info">
+              <h3>Beautiful</h3>
+              <p class="song-artist">Christina Aguilera</p>
+              <p class="song-keywords">self-acceptance, confidence, emotions</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- СТРАНИЦА ПЕСНИ -->
+<div id="song-page" class="hidden">
+  <main class="container">
+    <div class="back-row">
+      <button class="back-btn" id="back-module">← Back to Module 4</button>
+    </div>
+
+    <section class="song-hero" id="song-section">
+      <div class="song-top">
+        <div class="song-cover-large">
+  <img src="images/one-direction-cover.png" alt="What Makes You Beautiful cover">
+</div>
+
+        <div class="song-meta-card">
+          <p class="album-line">Up All Night, 2011</p>
+          <h2>What Makes You Beautiful</h2>
+          <p class="artist-line">One Direction</p>
+        </div>
+      </div>
+
+      <div class="song-description-card">
+        <p>
+          What Makes You Beautiful is a pop song by One Direction. It is about seeing someone who feels unsure about themselves, but real beauty comes from inside. The song says that the person is amazing just the way they are, even if they don’t realize it. It was released in 2011 as part of their debut album, Up All Night. The chorus talks about how they are more beautiful when they smile and feel confident.
+        </p>
+      </div>
+
+      <section class="task-card">
+        <div class="task-header">
+          <h3>Audio</h3>
+          <span class="task-number">Song player</span>
+        </div>
+        <p class="task-intro">
+          You can add your own audio file later. For now, the player area is already prepared.
+        </p>
+        <audio controls class="audio-player">
+  <source src="audio/what-makes-you-beautiful.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+      </section>
+
+      <section class="task-card" id="task1">
+        <div class="task-header">
+          <h3>№1 What does beauty mean?</h3>
+          <span class="task-number">Open question</span>
+        </div>
+        <div class="question-block">
+          <p><strong>1.</strong> What does it mean to be beautiful to you? Is it only about appearance, or should certain qualities and inner traits also matter?</p>
+          <p><strong>2.</strong> Why might teenagers lack self-confidence or have low self-esteem? Name 3 reasons.</p>
+        </div>
+      </section>
+
+      <section class="task-card" id="task2">
+        <div class="task-header task-header-wrap">
+          <h3>№2 Listen to the song and fill in the gaps</h3>
+          <button class="small-btn" id="toggle-lyrics-btn">Show the full text</button>
+        </div>
+
+        <div class="lyrics-exercise">
+          <p>You're <input type="text" class="lyric-input">, don't know what for</p>
+          <p>You're turnin' heads when you <input type="text" class="lyric-input"> the door</p>
+          <p>Don't need <input type="text" class="lyric-input"> to <input type="text" class="lyric-input"> up (Huh)</p>
+          <p>Bein' the way that you are is <input type="text" class="lyric-input"></p>
+          <p>Everyone else in the room can see it</p>
+          <p>Everyone else but you</p>
+          <p>Baby, you <input type="text" class="lyric-input"> my world like nobody else</p>
+          <p>The way that you <input type="text" class="lyric-input"> your hair gets me <input type="text" class="lyric-input"></p>
+          <p>But when you smile at the ground, it ain't <input type="text" class="lyric-input"> to tell</p>
+          <p>You don't know, oh-oh, you don't know you're beautiful</p>
+          <p>If only you saw what I can see</p>
+          <p>You'll understand why I want you so <input type="text" class="lyric-input"></p>
+          <p>Right now I'm looking at you and I can't believe</p>
+          <p>You don't know, oh-oh, you don't know you're beautiful, oh-oh</p>
+          <p>That's what makes you beautiful</p>
+          <p>So c-come on, you got it <input type="text" class="lyric-input"></p>
+          <p><input type="text" class="lyric-input"> I'm right, I put it in a song</p>
+          <p>I don't know why you're <input type="text" class="lyric-input"></p>
+          <p>And <input type="text" class="lyric-input"> when I look into your eyes</p>
+        </div>
+
+        <div id="full-lyrics-box" class="full-lyrics hidden">
+          <h4>Full text</h4>
+          <p>You're <span class="highlight-word">insecure</span>, don't know what for</p>
+          <p>You're turnin' heads when you <span class="highlight-word">walk through</span> the door</p>
+          <p>Don't need <span class="highlight-word">makeup</span> to <span class="highlight-word">cover</span> up (Huh)</p>
+          <p>Bein' the way that you are is <span class="highlight-word">enough</span></p>
+          <p>Everyone else in the room can see it</p>
+          <p>Everyone else but you</p>
+          <p>Baby, you <span class="highlight-word">light up</span> my world like nobody else</p>
+          <p>The way that you <span class="highlight-word">flip</span> your hair gets me <span class="highlight-word">overwhelmed</span></p>
+          <p>But when you smile at the ground, it ain't <span class="highlight-word">hard</span> to tell</p>
+          <p>You don't know, oh-oh, you don't know you're beautiful</p>
+          <p>If only you saw what I can see</p>
+          <p>You'll understand why I want you so <span class="highlight-word">desperately</span></p>
+          <p>Right now I'm looking at you and I can't believe</p>
+          <p>You don't know, oh-oh, you don't know you're beautiful, oh-oh</p>
+          <p>That's what makes you beautiful</p>
+          <p>So c-come on, you got it <span class="highlight-word">wrong</span></p>
+          <p><span class="highlight-word">To prove</span> I'm right, I put it in a song</p>
+          <p>I don't know why you're <span class="highlight-word">being shy</span></p>
+          <p>And <span class="highlight-word">turn away</span> when I look into your eyes</p>
+        </div>
+        <div class="check-gap-row">
+  <button id="check-gaps-btn" class="check-btn">Check answers</button>
+  <div id="gap-result" class="tf-result"></div>
+</div>
+      </section>
+      <section class="task-card" id="task3">
+  <div class="task-header">
+    <h3>№3 True or False</h3>
+    <span class="task-number">Auto-check</span>
+  </div>
+
+  <div class="tf-list">
+
+    <div class="tf-item" data-answer="F">
+      <p>1. The singer tells the girl she should change her look.</p>
+      <div class="tf-buttons">
+        <button class="tf-btn">T</button>
+        <button class="tf-btn">F</button>
+      </div>
+    </div>
+
+    <div class="tf-item" data-answer="F">
+      <p>2. The girl knows she is beautiful.</p>
+      <div class="tf-buttons">
+        <button class="tf-btn">T</button>
+        <button class="tf-btn">F</button>
+      </div>
+    </div>
+
+    <div class="tf-item" data-answer="T">
+      <p>3. The singer believes the girl is beautiful even when she tries to hide it.</p>
+      <div class="tf-buttons">
+        <button class="tf-btn">T</button>
+        <button class="tf-btn">F</button>
+      </div>
+    </div>
+
+    <div class="tf-item" data-answer="F">
+      <p>4. The singer says he finds it easy to express his feelings.</p>
+      <div class="tf-buttons">
+        <button class="tf-btn">T</button>
+        <button class="tf-btn">F</button>
+      </div>
+    </div>
+
+    <div class="tf-item" data-answer="F">
+      <p>5. The phrase “That’s what makes you beautiful” refers only to her appearance.</p>
+      <div class="tf-buttons">
+        <button class="tf-btn">T</button>
+        <button class="tf-btn">F</button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="tf-footer">
+    <button id="check-tf-btn" class="check-btn">Check</button>
+    <div id="tf-result" class="tf-result"></div>
+  </div>
+</section>
+<section class="task-card" id="task4">
+  <div class="task-header">
+    <h3>№4 Find in lyrics</h3>
+    <span class="task-number">Auto-check</span>
+  </div>
+
+  <p class="task-intro">
+    Write the correct word or phrase from the lyrics next to each definition.
+  </p>
+
+  <div class="vocab-list">
+    <div class="vocab-item">
+      <label>Feeling unsure about yourself or your abilities; lacking confidence:</label>
+      <input type="text" class="vocab-input" data-answer="insecure">
+    </div>
+
+    <div class="vocab-item">
+      <label>To hide something so others won’t notice it:</label>
+      <input type="text" class="vocab-input" data-answer="cover up">
+    </div>
+
+    <div class="vocab-item">
+      <label>To be stressed, overloaded, exhausted:</label>
+      <input type="text" class="vocab-input" data-answer="overwhelmed">
+    </div>
+
+    <div class="vocab-item">
+      <label>Lovely, attractive, charming:</label>
+      <input type="text" class="vocab-input" data-answer="beautiful">
+    </div>
+
+    <div class="vocab-item">
+      <label>In a way that shows extreme need or desire; almost without hope:</label>
+      <input type="text" class="vocab-input" data-answer="desperately">
+    </div>
+  </div>
+
+  <div class="drag-actions">
+    <button id="check-vocab-btn" class="check-btn">Check</button>
+    <button id="reset-vocab-btn" class="small-btn" type="button">Reset</button>
+    <div id="vocab-result" class="tf-result"></div>
+  </div>
+</section>
+<section class="task-card" id="task5">
+  <div class="task-header">
+    <h3>№5 Match the words with the pictures</h3>
+    <span class="task-number">Drag & Drop</span>
+  </div>
+
+  <p class="task-intro">
+    Drag the words into the correct box, then press Check.
+  </p>
+
+  <div class="dragdrop-layout">
+    <div class="drop-zones">
+
+      <div class="drop-card">
+        <div class="drop-image-wrap">
+          <img src="images/confident-person.png" alt="Confident person" class="drop-photo">
+        </div>
+        <h4>Picture A</h4>
+        <div class="drop-zone" data-group="confident"></div>
+      </div>
+
+      <div class="drop-card">
+        <div class="drop-image-wrap">
+          <img src="images/insecure-person.png" alt="Insecure person" class="drop-photo">
+        </div>
+        <h4>Picture B</h4>
+        <div class="drop-zone" data-group="insecure"></div>
+      </div>
+
+    </div>
+
+    <div class="word-bank-wrap">
+      <h4>Word bank</h4>
+      <div class="word-bank" id="word-bank">
+        <div class="drag-word" draggable="true" data-group="insecure">Insecure</div>
+        <div class="drag-word" draggable="true" data-group="insecure">Overwhelmed</div>
+        <div class="drag-word" draggable="true" data-group="insecure">Low self-esteem</div>
+        <div class="drag-word" draggable="true" data-group="insecure">Hides his feelings</div>
+        <div class="drag-word" draggable="true" data-group="insecure">Stressed</div>
+
+        <div class="drag-word" draggable="true" data-group="confident">Self-confident</div>
+        <div class="drag-word" draggable="true" data-group="confident">Charming</div>
+        <div class="drag-word" draggable="true" data-group="confident">Light up the world</div>
+        <div class="drag-word" draggable="true" data-group="confident">Believes in himself</div>
+        <div class="drag-word" draggable="true" data-group="confident">Feels comfortable with his appearance</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="drag-actions">
+    <button id="check-drag-btn" class="check-btn">Check</button>
+    <button id="reset-drag-btn" class="small-btn" type="button">Reset</button>
+    <div id="drag-result" class="tf-result"></div>
+  </div>
+</section>
+<section class="task-card" id="task6">
+  <div class="task-header">
+    <h3>№6 Giving Supportive Advice</h3>
+    <span class="task-number">Writing task</span>
+  </div>
+
+  <div class="advice-layout">
+    <div class="advice-content">
+      <p class="task-intro">
+        Read the two situations below. For each person, write 3-4 supportive and practical
+        suggestions to help them overcome their insecurity, using these starters:
+      </p>
+
+      <ul class="starter-list">
+        <li>You could try…</li>
+        <li>Why not…?</li>
+        <li>It might help to…</li>
+        <li>Have you thought about…?</li>
+        <li>Remember that…</li>
+      </ul>
+
+      <div class="situation-grid">
+        <div class="situation-card linda-card">
+          <h4>Linda</h4>
+          <p>
+            «I’m Linda, and I’m terrified of performing on stage. My voice shakes,
+            and I feel so shy that I can barely speak.»
+          </p>
+        </div>
+
+        <div class="situation-card max-card">
+          <h4>Max</h4>
+          <p>
+            «I’m Max, and I’m afraid of making new friends. I get really self-conscious
+            and think I look silly when I try to talk to people.»
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="advice-illustration">
+  <div class="thinking-card">
+    <img src="images/linda-max.png" alt="Linda and Max thinking" class="advice-image">
+    <p>Think, support and give kind advice</p>
+  </div>
+</div>
+  </div>
+</section>
+    </section>
+  </main>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
